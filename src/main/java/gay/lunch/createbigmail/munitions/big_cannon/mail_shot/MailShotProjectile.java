@@ -50,7 +50,7 @@ public class MailShotProjectile extends AbstractBigCannonProjectile {
     }
 
     public boolean hasPackage() {
-        return !this.getTracer().isEmpty();
+        return !this.getTracer().isEmpty(); // TODO: wtf?
     }
 
     public void setPackage(ItemStack stack) {
